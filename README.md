@@ -1,11 +1,10 @@
 <h1 align="center">
     API de Autenticação com .NET 8 + JWT + MySQL
 </h1>
----
+
 <h2>
-    Arquitetura:
+    🗂 Arquitetura:
 </h2>
-# Indice
 
 - Repository Pattern
 - DTO
@@ -69,7 +68,7 @@ Ter instaldo - .NET 8 SDK
     ✅ MySQL
     ✅ Boas práticas REST
 ```
-## 🗂 pacotes NuGet - Recomendado (estável para .NET 8)
+## 🗂 pacotes NuGet - (estável para .NET 8)
 ```bash
     dotnet add package Microsoft.EntityFrameworkCore --version 8.0.0
     dotnet add package Microsoft.EntityFrameworkCore.Design --version 8.0.0
@@ -85,7 +84,7 @@ Ter instaldo - .NET 8 SDK
 ```bash
 
     # Clonar o repositório
-    $ git clone https://github.com/Ariel-LFerreira/estudos.git
+    $ git clone https://github.com/Ariel-LFerreira/Auth-API.git
 
 ```
 
